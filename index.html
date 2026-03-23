@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        /* التنسيق اللي في الصورة */
+        body {
+            background-color: #fce4ec; /* لون خلفية بينك هادي */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .Happy__Birthday {
+            color: #c2185b;
+            font-size: 3.5em;
+            font-weight: 700;
+            text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.7);
+            text-align: center;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        /* إضافة حركة بسيطة عشان تبقى النسخة أحلى */
+        .Happy__Birthday:hover {
+            transform: scale(1.1);
+        }
+
+        /* تأثير الـ Content اللي كان في الصورة */
+        .Happy__Birthday::after {
+            content: "Happy Birthday! 🎂";
+            display: block;
+        }
+
+        /* شوية ديكور إضافي */
+        .container {
+            border: 2px dashed #c2185b;
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="Happy__Birthday"></div>
+    </div>
+
+</body>
+</html>
